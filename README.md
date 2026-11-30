@@ -2,6 +2,8 @@
 
 My Nix config using Nix flakes and home manager. Currently use NixOS on my personal laptop and desktop, both using KDE Plasma 6 as DE.
 
+My Neovim config is managed in [separate repo](https://github.com/jamesyoung-15/nvim-config).
+
 ## Preview
 
 ![Floating Setup](./assets/20240830_KDESetup_4.png)
