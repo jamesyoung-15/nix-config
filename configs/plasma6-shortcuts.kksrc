@@ -18,15 +18,15 @@ Switch to Next Keyboard Layout=Ctrl+Alt+K
 AboutApp=
 AboutKDE=
 Activate Next Tab=Ctrl+PgDown; Ctrl+]
-Activate Previous Tab=Ctrl+PgUp; Ctrl+[
+Activate Previous Tab=Ctrl+[; Ctrl+PgUp
 ActualSize=Ctrl+0
 AddBookmark=
-Back=Back; Alt+Left
+Back=Alt+Left; Back
 BackwardWord=Ctrl+Left
 Begin=Ctrl+Home
 BeginningOfLine=Home
 Clear=
-Close=Ctrl+Esc; Ctrl+W
+Close=Ctrl+W; Ctrl+Esc
 ConfigureNotifications=
 ConfigureToolbars=
 Copy=Ctrl+Ins; Ctrl+C
@@ -48,7 +48,7 @@ FindPrev=Shift+F3
 FitToHeight=
 FitToPage=
 FitToWidth=
-Forward=Alt+Right; Forward
+Forward=Forward; Alt+Right
 ForwardWord=Ctrl+Right
 FullScreen=
 Goto=
@@ -75,7 +75,7 @@ PrintPreview=
 Prior=PgUp
 Quit=Ctrl+Q
 Redo=Ctrl+Shift+Z
-Reload=F5; Refresh
+Reload=Refresh; F5
 RenameFile=F2
 Replace=Ctrl+R
 ReportBug=
@@ -85,7 +85,7 @@ RotateUp=Up
 Save=Ctrl+S
 SaveAs=Ctrl+Shift+S
 SelectAll=Ctrl+A
-ShowHideHiddenFiles=Ctrl+H; Alt+.
+ShowHideHiddenFiles=Alt+.; Ctrl+H
 ShowMenubar=Ctrl+M
 ShowStatusbar=
 ShowToolbar=
@@ -100,9 +100,24 @@ Zoom=
 ZoomIn=Ctrl++; Ctrl+=
 ZoomOut=Ctrl+-
 
+[Strawberry][Global Shortcuts]
+next_track=
+play_pause=
+prev_track=
+stop=
+
+[bruno][Global Shortcuts]
+0949403A781DBC7F3EC6F299074323BD-=
+
 [code.desktop][Global Shortcuts]
 _launch=Meta+C
 new-empty-window=
+
+[com.usebruno.Bruno][Global Shortcuts]
+479D093581B07575BADB92029D4E2789-=
+
+[electron][Global Shortcuts]
+0949403A781DBC7F3EC6F299074323BD-=
 
 [firefox.desktop][Global Shortcuts]
 _launch=Meta+B
@@ -111,12 +126,10 @@ new-window=
 profile-manager-window=
 
 [kaccess][Global Shortcuts]
-Toggle Screen Reader On and Off=Meta+Alt+S
+Toggle Screen Reader On and Off=
 
-[kcm_touchpad][Global Shortcuts]
-Disable Touchpad=Touchpad Off
-Enable Touchpad=Touchpad On
-Toggle Touchpad=Touchpad Toggle; Meta+Ctrl+Zenkaku Hankaku
+[kitty.desktop][Global Shortcuts]
+_launch=Meta+T
 
 [kmix][Global Shortcuts]
 decrease_microphone_volume=Microphone Volume Down
@@ -125,29 +138,32 @@ decrease_volume_small=Shift+Volume Down
 increase_microphone_volume=Microphone Volume Up
 increase_volume=Volume Up
 increase_volume_small=Shift+Volume Up
-mic_mute=Microphone Mute; Meta+Volume Mute
+mic_mute=Meta+Volume Mute; Microphone Mute
 mute=Volume Mute
 
 [ksmserver][Global Shortcuts]
 Halt Without Confirmation=
-Lock Session=Ctrl+Alt+L; Screensaver
+Lock Session=Screensaver; Ctrl+Alt+L
 Log Out=Ctrl+Alt+Del
 Log Out Without Confirmation=
+LogOut=
 Reboot=Ctrl+Alt+B
 Reboot Without Confirmation=
 Shut Down=
 
 [kwin][Global Shortcuts]
 Activate Window Demanding Attention=Ctrl+Alt+A
+ClearLastMouseMark=Meta+Shift+F12
+ClearMouseMarks=Meta+Shift+F11
 Cycle Overview=
 Cycle Overview Opposite=
 Decrease Opacity=
 Edit Tiles=
 Expose=Ctrl+F9
-ExposeAll=Launch (C); Ctrl+F10
+ExposeAll=Ctrl+F10; Launch (C)
 ExposeClass=Ctrl+F7
 ExposeClassCurrentDesktop=
-Grid View=Meta+G
+Grid View=Ctrl+F11; Meta+G
 Increase Opacity=
 Kill Window=Ctrl+Alt+Esc
 KrohnkiteBTreeLayout=
@@ -169,9 +185,9 @@ KrohnkiteQuarterLayout=
 KrohnkiteRotate=
 KrohnkiteRotatePart=
 KrohnkiteSetMaster=Meta+Return
-KrohnkiteShiftDown=Meta+Shift+J; Meta+Ctrl+Alt+Down
-KrohnkiteShiftLeft=Meta+Ctrl+Alt+Left; Meta+Shift+H
-KrohnkiteShiftRight=Meta+Shift+L; Meta+Ctrl+Alt+Right
+KrohnkiteShiftDown=Meta+Ctrl+Alt+Down; Meta+Shift+J
+KrohnkiteShiftLeft=Meta+Shift+H; Meta+Ctrl+Alt+Left
+KrohnkiteShiftRight=Meta+Ctrl+Alt+Right; Meta+Shift+L
 KrohnkiteShiftUp=Meta+Shift+K; Meta+Ctrl+Alt+Up
 KrohnkiteShrinkHeight=Meta+Ctrl+K
 KrohnkiteShrinkWidth=Meta+Ctrl+H
@@ -183,6 +199,7 @@ KrohnkiteTileLayout=Meta+Ctrl+Space
 KrohnkiteToggleFloat=Meta+F
 KrohnkiteTreeColumnLayout=
 KrohnkitegrowWidth=Meta+Ctrl+L
+Move Tablet to Next LogicalOutput=
 Move Tablet to Next Output=
 MoveMouseToCenter=Meta+F6
 MoveMouseToFocus=Meta+F5
@@ -201,7 +218,7 @@ Switch Window Down=Meta+Alt+Down
 Switch Window Left=Meta+Alt+Left
 Switch Window Right=Meta+Alt+Right
 Switch Window Up=Meta+Alt+Up
-Switch to Desktop 1=Ctrl+F1
+Switch to Desktop 1=Ctrl+F1; Meta+1
 Switch to Desktop 10=
 Switch to Desktop 11=
 Switch to Desktop 12=
@@ -212,15 +229,20 @@ Switch to Desktop 16=
 Switch to Desktop 17=
 Switch to Desktop 18=
 Switch to Desktop 19=
-Switch to Desktop 2=Ctrl+F2
+Switch to Desktop 2=Ctrl+F2; Meta+2
 Switch to Desktop 20=
-Switch to Desktop 3=Ctrl+F3
-Switch to Desktop 4=Ctrl+F4
-Switch to Desktop 5=
-Switch to Desktop 6=
-Switch to Desktop 7=
-Switch to Desktop 8=
-Switch to Desktop 9=
+Switch to Desktop 21=
+Switch to Desktop 22=
+Switch to Desktop 23=
+Switch to Desktop 24=
+Switch to Desktop 25=
+Switch to Desktop 3=Meta+3; Ctrl+F3
+Switch to Desktop 4=Ctrl+F4; Meta+4
+Switch to Desktop 5=Meta+5
+Switch to Desktop 6=Meta+6
+Switch to Desktop 7=Meta+7
+Switch to Desktop 8=Meta+8
+Switch to Desktop 9=Meta+9
 Switch to Next Desktop=
 Switch to Next Screen=
 Switch to Previous Desktop=
@@ -250,12 +272,16 @@ Walk Through Windows of Current Application Alternative (Reverse)=
 Window Above Other Windows=
 Window Below Other Windows=
 Window Close=Alt+F4
+Window Custom Quick Tile Bottom=
+Window Custom Quick Tile Left=
+Window Custom Quick Tile Right=
+Window Custom Quick Tile Top=
 Window Fullscreen=Meta+Alt+F; Meta+PgUp
 Window Grow Horizontal=
 Window Grow Vertical=
 Window Lower=
 Window Maximize=Meta+M
-Window Maximize Horizontal=
+Window Maximize Horizontal=Meta+Ctrl+Shift+M
 Window Maximize Vertical=Meta+Shift+M
 Window Minimize=Meta+PgDown
 Window Move=
@@ -288,7 +314,7 @@ Window Resize=
 Window Shade=
 Window Shrink Horizontal=
 Window Shrink Vertical=
-Window to Desktop 1=
+Window to Desktop 1=Meta+!
 Window to Desktop 10=
 Window to Desktop 11=
 Window to Desktop 12=
@@ -299,15 +325,20 @@ Window to Desktop 16=
 Window to Desktop 17=
 Window to Desktop 18=
 Window to Desktop 19=
-Window to Desktop 2=
+Window to Desktop 2=Meta+@
 Window to Desktop 20=
-Window to Desktop 3=
-Window to Desktop 4=
-Window to Desktop 5=
-Window to Desktop 6=
-Window to Desktop 7=
-Window to Desktop 8=
-Window to Desktop 9=
+Window to Desktop 21=
+Window to Desktop 22=
+Window to Desktop 23=
+Window to Desktop 24=
+Window to Desktop 25=
+Window to Desktop 3=Meta+#
+Window to Desktop 4=Meta+$
+Window to Desktop 5=Meta+%
+Window to Desktop 6=Meta+^
+Window to Desktop 7=Meta+&
+Window to Desktop 8=Meta+*
+Window to Desktop 9=Meta+(
 Window to Next Desktop=
 Window to Next Screen=
 Window to Previous Desktop=
@@ -320,6 +351,7 @@ Window to Screen 4=
 Window to Screen 5=
 Window to Screen 6=
 Window to Screen 7=
+disableInputCapture=Meta+Shift+Esc
 view_actual_size=Meta+0
 view_zoom_in=Meta+=
 view_zoom_out=Meta+-
@@ -332,7 +364,23 @@ pausemedia=Media Pause
 playmedia=
 playpausemedia=Media Play
 previousmedia=Media Previous
+seekbackwardmedia=Media Rewind
+seekbackwardmedialong=
+seekforwardmedia=Media Fast Forward
+seekforwardmedialong=
 stopmedia=Media Stop
+
+[org.b3log.siyuan][Global Shortcuts]
+38D6AF1F0AAC5B9ACD183916C71C3240-Alt+M=
+
+[org.chromium.Chromium][Global Shortcuts]
+D5D6D22B4AED2E2AE233B27579CB8C87-launch-element-picker=
+D5D6D22B4AED2E2AE233B27579CB8C87-launch-element-zapper=
+D5D6D22B4AED2E2AE233B27579CB8C87-launch-logger=
+D5D6D22B4AED2E2AE233B27579CB8C87-open-dashboard=
+D5D6D22B4AED2E2AE233B27579CB8C87-relax-blocking-mode=
+D5D6D22B4AED2E2AE233B27579CB8C87-toggle-cosmetic-filtering=
+D5D6D22B4AED2E2AE233B27579CB8C87-toggle-javascript=
 
 [org.kde.dolphin.desktop][Global Shortcuts]
 _launch=Meta+E
@@ -340,14 +388,14 @@ _launch=Meta+E
 [org.kde.konsole.desktop][Global Shortcuts]
 NewTab=
 NewWindow=
-_launch=Meta+T
+_launch=Meta+Shift+T
 
 [org.kde.krunner.desktop][Global Shortcuts]
 RunClipboard=Alt+Shift+F2
-_launch=Meta+R; Search; Alt+Space; Alt+F2
+_launch=Meta+R; Alt+F2; Search; Alt+Space
 
 [org.kde.kscreen.desktop][Global Shortcuts]
-ShowOSD=Meta+P; Display
+ShowOSD=Display; Meta+P
 
 [org.kde.plasma-systemmonitor.desktop][Global Shortcuts]
 _launch=Meta+Esc
@@ -359,13 +407,18 @@ _launch=Meta+.
 ActiveWindowScreenShot=Meta+Print
 CurrentMonitorScreenShot=Ctrl+Print
 FullScreenScreenShot=
-OpenWithoutScreenshot=
+OpenWithoutScreenshot=Meta+Shift+S
 RecordRegion=Meta+Shift+R
 RecordScreen=Meta+Alt+R
 RecordWindow=Meta+Ctrl+R
 RectangularRegionScreenShot=Meta+Shift+Print
 WindowUnderCursorScreenShot=
 _launch=Print
+
+[org.kde.touchpadshortcuts.desktop][Global Shortcuts]
+DisableTouchpad=Touchpad Off
+EnableTouchpad=Touchpad On
+ToggleTouchpad=Meta+Ctrl+Zenkaku Hankaku; Touchpad Toggle
 
 [org_kde_powerdevil][Global Shortcuts]
 Decrease Keyboard Brightness=Keyboard Brightness Down
@@ -383,16 +436,18 @@ Turn Off Screen=
 powerProfile=
 
 [plasmashell][Global Shortcuts]
-activate task manager entry 1=Meta+1
+Slideshow Wallpaper Next Image=
+activate application launcher=Meta
+activate task manager entry 1=
 activate task manager entry 10=
-activate task manager entry 2=Meta+2
-activate task manager entry 3=Meta+3
-activate task manager entry 4=Meta+4
-activate task manager entry 5=Meta+5
-activate task manager entry 6=Meta+6
-activate task manager entry 7=Meta+7
-activate task manager entry 8=Meta+8
-activate task manager entry 9=Meta+9
+activate task manager entry 2=
+activate task manager entry 3=
+activate task manager entry 4=
+activate task manager entry 5=
+activate task manager entry 6=
+activate task manager entry 7=
+activate task manager entry 8=
+activate task manager entry 9=
 activate widget 114=
 activate widget 147=
 activate widget 29=
@@ -404,6 +459,7 @@ clipboard_action=Ctrl+Alt+X
 cycle-panels=Meta+Alt+P
 cycleNextAction=
 cyclePrevAction=
+edit_clipboard=
 manage activities=Meta+Q
 next activity=Meta+Tab
 previous activity=Meta+Shift+Tab
@@ -417,9 +473,19 @@ switch to previous activity=
 toggle do not disturb=
 
 [systemsettings.desktop][Global Shortcuts]
-_launch=Tools
+_launch=Meta+I; Tools
 kcm-kscreen=
 kcm-lookandfeel=
 kcm-powerdevilprofilesconfig=
 kcm-screenlocker=
 kcm-users=
+
+[wacomtablet][Global Shortcuts]
+Map to fullscreen=Meta+Ctrl+F
+Map to screen 1=Meta+Ctrl+1
+Map to screen 2=Meta+Ctrl+2
+Next Profile=Meta+Ctrl+N
+Previous Profile=Meta+Ctrl+P
+Toggle screen map selection=Meta+Ctrl+M
+Toggle stylus mode=Meta+Ctrl+S
+Toggle touch tool=Meta+Ctrl+T
