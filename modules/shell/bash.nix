@@ -1,6 +1,8 @@
 { config, pkgs, ... }:
 
 {
+  programs.direnv.enable = true;   # installs direnv + nix-direnv, adds the bash hook
+
   # bash setup
   programs.bash = {
     interactiveShellInit = ''

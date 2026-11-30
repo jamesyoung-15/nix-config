@@ -48,7 +48,6 @@
     tmux
     screen
     tree
-    direnv
     parallel
     ripgrep
     fd
