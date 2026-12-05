@@ -62,7 +62,6 @@
 
   # framework 13 specific packages
   environment.systemPackages = with pkgs; [
-    polychromatic
   ];
 
   # Change default editor from nano to neovim
