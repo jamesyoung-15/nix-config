@@ -56,7 +56,6 @@
       "video"
       "render"
       "input"
-      "openrazer"
     ];
     packages = with pkgs; [ ];
   };
@@ -65,9 +64,6 @@
   environment.systemPackages = with pkgs; [
     polychromatic
   ];
-
-  # open razer
-  hardware.openrazer.enable = true;
 
   # Change default editor from nano to neovim
   environment.variables = {
