@@ -17,6 +17,7 @@
     (pkgs.unstable.llama-cpp.override {
       rocmPackages = pkgs.rocmPackages;
       rocmGpuTargets = [ "gfx1030" ];
+      vulkanSupport = true;
     })
     pkgs.unstable.pi-coding-agent
 
