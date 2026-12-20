@@ -17,6 +17,7 @@
   services.fwupd.enable = true; # firmware
   services.power-profiles-daemon.enable = true; # battery, power-profile-daemon recommended for AMD over tlp
   services.fprintd.enable = true; # fingerprint
+  services.automatic-timezoned.enable = true; # auto timezone from geolocation
 
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
